@@ -1,3 +1,12 @@
+# Specification:
+
+## Models
+- User
+- Post
+- Category
+- Tag
+- Comment (?)
+
 ## Font
 - Bebas Neue (headers and logo)
 - Noto Sans (body text and links)
@@ -9,4 +18,5 @@ font-family: 'Noto Sans', sans-serif;
 font-family: 'Bebas Neue', cursive;
 ```
 
-Colours: 
+## Colours: 
+Not decided yet.
