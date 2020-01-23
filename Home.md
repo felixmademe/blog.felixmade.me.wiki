@@ -19,4 +19,4 @@ font-family: 'Bebas Neue', cursive;
 ```
 
 ## Colours: 
-Not decided yet.
+Colours should be fetched from https://flatuicolors.com/palette/tr. 
